@@ -16,7 +16,7 @@ public class ComponentsPage extends BasePage {
     private final By logoutLink = By.id("logout_sidebar_link");
     private final By resetAppStateLink = By.id("reset_sidebar_link");
     private final By footer = By.cssSelector(".footer");
-    private final By twitterLink = By.cssSelector(".social_twitter a");
+    private final By xLink = By.cssSelector(".social_x a");
     private final By facebookLink = By.cssSelector(".social_facebook a");
     private final By linkedInLink = By.cssSelector(".social_linkedin a");
     private final By copyright = By.cssSelector(".footer_copy");
@@ -72,7 +72,7 @@ public class ComponentsPage extends BasePage {
     }
 
     public boolean areSocialLinksDisplayed() {
-        return areAllElementsDisplayed(List.of(twitterLink, facebookLink, linkedInLink));
+        return areAllElementsDisplayed(List.of(xLink, facebookLink, linkedInLink));
     }
 
     public String getCopyrightText() {
